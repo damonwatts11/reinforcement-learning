@@ -1,0 +1,18 @@
+# downloaded data and training artefacts
+notebooks/data/
+notebooks/checkpoints/
+data/
+checkpoints/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Spark / misc
+spark-warehouse/
+metastore_db/
+derby.log
+.DS_Store
